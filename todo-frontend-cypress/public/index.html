@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ToDo List - Cypress Test</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>📝 ToDo List</h1>
+
+    <section id="form-section" class="form-section">
+      <h2>Criar Nova Tarefa</h2>
+      <input type="text" id="titulo" placeholder="Título da tarefa" data-cy="input-titulo" />
+      <input type="text" id="descricao" placeholder="Descrição" data-cy="input-descricao" />
+      <input type="datetime-local" id="encerramento" data-cy="input-encerramento" />
+      <button id="btn-criar" data-cy="btn-criar">Criar Tarefa</button>
+      <div id="mensagem" class="mensagem"></div>
+    </section>
+
+    <section class="search-section">
+      <h2>Buscar Tarefa</h2>
+      <input type="number" id="busca-id" placeholder="Buscar por ID" data-cy="input-busca-id" />
+      <button id="btn-buscar" data-cy="btn-buscar">Buscar</button>
+      <ul id="busca-especifica" data-cy="busca-resultado"></ul>
+    </section>
+
+    <section class="tasks-section">
+      <h2>⏳ Tarefas Pendentes</h2>
+      <ul id="tarefas-pendentes" data-cy="tarefas-pendentes"></ul>
+    </section>
+
+    <section class="tasks-section">
+      <h2>📋 Todas as Tarefas</h2>
+      <button id="btn-atualizar" data-cy="btn-atualizar">Atualizar Lista</button>
+      <ul id="tarefas-geral" data-cy="tarefas-geral"></ul>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

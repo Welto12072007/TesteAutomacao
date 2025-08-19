@@ -1,0 +1,14 @@
+{
+  "name": "todo-frontend-cypress",
+  "version": "1.0.0",
+  "description": "Frontend ToDo com testes Cypress E2E",
+  "scripts": {
+    "start": "http-server public -p 5500 -c-1",
+    "test": "cypress run --e2e",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "http-server": "^14.1.1"
+  }
+}

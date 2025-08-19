@@ -1,0 +1,29 @@
+{
+  "name": "teste-automacao-cypress",
+  "version": "1.0.0",
+  "description": "Projeto de automação de testes E2E com Cypress para aplicação ToDo",
+  "scripts": {
+    "install:all": "cd todo-api-cypress && npm install && cd ../todo-frontend-cypress && npm install",
+    "start:api": "cd todo-api-cypress && npm start",
+    "start:frontend": "cd todo-frontend-cypress && npm start",
+    "test:frontend": "cd todo-frontend-cypress && npx cypress run",
+    "test:frontend:open": "cd todo-frontend-cypress && npx cypress open",
+    "test:api": "cd todo-api-cypress && npx cypress run",
+    "test:api:open": "cd todo-api-cypress && npx cypress open",
+    "test:all": "npm run test:api && npm run test:frontend"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "automation",
+    "todo",
+    "nodejs",
+    "express"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
